@@ -35,4 +35,9 @@ message SourceCodeInfoExtension {
   //
   // This matches the shape of the public_dependency and weak_dependency fields.
   repeated int32 unused_dependency = 3;
+  // The indexes within the option_dependency field on FileDescriptorProto for those option dependencies
+  // that are not used.
+  //
+  // This matches the shape of the public_dependency, weak_dependency and unused_dependency fields.
+  repeated int32 unused_option_dependency = 4;
 }
